@@ -1,0 +1,90 @@
+body{
+    background:#111;
+    color:#FFD700;
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+header{
+    background:black;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    color:#FFD700;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:white;
+}
+
+main{
+    text-align:center;
+    padding:40px;
+}
+
+img{
+    border-radius:50%;
+    width:220px;
+    border:5px solid #FFD700;
+}
+
+h1,h2{
+    color:#FFD700;
+}
+
+p{
+    color:white;
+    width:70%;
+    margin:auto;
+    line-height:1.6;
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    margin: 15px 0;
+    color: white;
+    font-size: 20px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#taskList button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+#taskList span {
+    cursor: pointer;
+}
+form input, textarea{
+    width:300px;
+    padding:10px;
+    margin:5px;
+}
+
+textarea{
+    height:100px;
+}
+
+button{
+    background:#FFD700;
+    color:black;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:white;
+}
